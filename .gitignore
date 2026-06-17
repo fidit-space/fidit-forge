@@ -1,0 +1,21 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Obsidian AppImage & Executables
+*.AppImage
+Memory/Obsidian.AppImage
+
+# Environment Variables
+.env
+.env.local
+
+# Node/NPM (for any node tools in the future)
+node_modules/
+npm-debug.log*
+yarn-error.log

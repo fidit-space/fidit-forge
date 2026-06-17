@@ -1,0 +1,16 @@
+# Master System Changelog
+
+> **Purpose:** This file acts as an immutable log of all actions, changes, and setups performed by the engineering team (or AI assistant). If the system breaks, look here to see what changed last or use this history to rebuild.
+
+### [2026-06-16]
+- **INIT:** Created the `AGY` root directory on `/media/umair/DataDrive/AGY`.
+- **INIT:** Created the `ubuntu_support` subfolder for command-line friendly access.
+- **INIT:** Created the `Memory` directory to serve as the local AI memory and knowledge base.
+- **INSTALL:** Downloaded `Obsidian.AppImage` (v1.12.7) into `Memory` and made it executable to serve as the local GUI for this vault.
+- **SETUP:** Initialized the PMO & Engineering directory structure inside the `Memory` vault (`00_Inbox`, `10_Projects`, `20_Operations`, `30_Engineering`, `40_Logs_and_Audits`, `90_Templates`).
+- **SETUP:** Created the `000_Dashboard.md`, templates, and this `00_Master_Changelog.md`.
+- **PROJECT:** Initialized Project Plan for Enterprise WordPress Development & Migration Lab in `10_Projects`.
+- **RESEARCH:** Completed Phase 1 Research (Architecture, DB/Media Sync, CI/CD Strategy) and finalized blueprints in the Vault.
+- **FILE OPS:** Ingested user's Perplexity research papers and structured them into `10_Projects/Perplexity_Research/`.
+- **RESTRUCTURE:** Migrated all WP Lab research and plans into a dedicated `10_Projects/WP_Enterprise_Dev_Lab/` directory to ensure horizontal scalability for future projects.
+- **WRAP-UP:** Concluded Day 1. Summary compiled in `agy_day1.md`.
