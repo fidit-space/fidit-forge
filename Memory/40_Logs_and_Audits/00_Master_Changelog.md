@@ -19,3 +19,4 @@
 - **DISASTER RECOVERY:** Initialized Git in `/media/umair/DataDrive/AGY` and created a global `.gitignore` (ignoring large binaries like `Obsidian.AppImage`).
 - **DISASTER RECOVERY:** Created and pushed the private GitHub repository `agy-master-vault` to serve as the global master foundation.
 - **OPERATIONS:** Drafted `Memory/20_Operations/Disaster_Recovery_Plan.md` outlining the branch-per-project strategy off of the global `master`.
+- **HARDENING:** Updated `.gitignore` to block Obsidian cache files, configured Git LFS and merge strategies in `.gitattributes`, and deployed a custom pre-commit hook to block secrets and binary bloat.

@@ -17,5 +17,18 @@ Memory/Obsidian.AppImage
 
 # Node/NPM (for any node tools in the future)
 node_modules/
-npm-debug.log*
 yarn-error.log
+
+# Obsidian workspace files (device-specific)
+Memory/.obsidian/workspace.json
+Memory/.obsidian/workspace-mobile.json
+
+# Obsidian plugin caches and generated files
+Memory/.obsidian/cache/
+Memory/.obsidian/plugins/recent-files-obsidian/data.json
+Memory/.obsidian/plugins/obsidian-git/data.json
+Memory/.obsidian/plugins/obsidian-livesync/data.json
+Memory/.obsidian/plugins/obsidian-livesync/*.realm*
+
+# Theme and appearance (device-specific)
+Memory/.obsidian/appearance.json
