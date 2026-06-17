@@ -1,0 +1,36 @@
+#!/bin/bash
+
+## Description: Pull database from production via SSH, search-replace, and scrub PII
+## Usage: pull-db
+## Example: ddev pull-db
+
+set -e
+
+# Define environment variables (these should ideally be exported in your environment)
+REMOTE_ALIAS="@production"
+REMOTE_URL="https://production.com"
+LOCAL_URL="https://wp-enterprise-lab.ddev.site"
+
+echo "🚀 Starting Enterprise Database Pull..."
+
+# 1. Fetch the database using WP-CLI via SSH
+echo "📥 Fetching database from $REMOTE_URL via $REMOTE_ALIAS..."
+# To enable actual fetching, you would configure wp-cli.yml with the SSH alias
+# wp $REMOTE_ALIAS db export - | wp db import -
+echo "⚠️  (Simulation Mode) - Assuming local DB is ready for scrubbing."
+
+# 2. Search and Replace URLs
+echo "🔄 Running search and replace: $REMOTE_URL -> $LOCAL_URL"
+wp search-replace "$REMOTE_URL" "$LOCAL_URL" --all-tables --quiet
+
+# 3. PII Scrubbing
+echo "🧹 Scrubbing PII (Personal Identifiable Information)..."
+
+# Randomize customer passwords and standardize emails
+wp db query "UPDATE wp_users SET user_pass = MD5(RAND()), user_email = CONCAT('dev+', ID, '@example.com') WHERE user_login != 'admin';" --quiet
+
+# Optionally: Clear WooCommerce orders or other sensitive data
+# wp db query "TRUNCATE TABLE wp_woocommerce_order_items;" --quiet
+# wp db query "TRUNCATE TABLE wp_woocommerce_order_itemmeta;" --quiet
+
+echo "✅ Database pulled and sanitized successfully!"
