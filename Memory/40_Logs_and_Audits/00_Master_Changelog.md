@@ -20,3 +20,9 @@
 - **DISASTER RECOVERY:** Created and pushed the private GitHub repository `agy-master-vault` to serve as the global master foundation.
 - **OPERATIONS:** Drafted `Memory/20_Operations/Disaster_Recovery_Plan.md` outlining the branch-per-project strategy off of the global `master`.
 - **HARDENING:** Updated `.gitignore` to block Obsidian cache files, configured Git LFS and merge strategies in `.gitattributes`, and deployed a custom pre-commit hook to block secrets and binary bloat.
+- **PROJECT INIT (WP Lab):** On the `project/wp-enterprise-lab` branch, we provisioned a stateless WordPress environment using Roots Bedrock and DDEV. Symlinked `docs` to PMO vault.
+- **OPERATIONS:** Engineered `ddev pull-db` custom command for SSH database sync, URL replacement, and PII anonymization.
+- **OPERATIONS:** Implemented zero-sync media workflow using `humanmade/s3-uploads` to route `wp-content/uploads` directly to AWS S3.
+- **CICD:** Implemented PHP Deployer (`deploy.php`) and `.github/workflows/wp-deploy.yml` for zero-downtime atomic staging deployments.
+- **AUTOMATION:** Cloned the finalized Bedrock template into `Memory/30_Engineering/WP_Boilerplate` to serve as our Gold Standard.
+- **AUTOMATION:** Created `spin-up-wp.sh` at the vault root. We can now instantly scaffold new isolated client environments, injecting secure salts and configurations with a single command.
