@@ -14,3 +14,8 @@
 - **FILE OPS:** Ingested user's Perplexity research papers and structured them into `10_Projects/Perplexity_Research/`.
 - **RESTRUCTURE:** Migrated all WP Lab research and plans into a dedicated `10_Projects/WP_Enterprise_Dev_Lab/` directory to ensure horizontal scalability for future projects.
 - **WRAP-UP:** Concluded Day 1. Summary compiled in `agy_day1.md`.
+
+### [2026-06-17]
+- **DISASTER RECOVERY:** Initialized Git in `/media/umair/DataDrive/AGY` and created a global `.gitignore` (ignoring large binaries like `Obsidian.AppImage`).
+- **DISASTER RECOVERY:** Created and pushed the private GitHub repository `agy-master-vault` to serve as the global master foundation.
+- **OPERATIONS:** Drafted `Memory/20_Operations/Disaster_Recovery_Plan.md` outlining the branch-per-project strategy off of the global `master`.
