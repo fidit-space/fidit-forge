@@ -15,7 +15,7 @@ Docker is the engine that runs all our projects in isolated containers, meaning 
 This single command downloads our entire architectural blueprint.
 
 ```bash
-git clone https://github.com/your-username/fidit-forge.git
+git clone https://github.com/fidit-space/fidit-forge.git
 cd fidit-forge
 ```
 

@@ -12,7 +12,7 @@ Want a full enterprise-grade Docker environment up and running in 10 seconds?
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/your-username/fidit-forge.git
+git clone https://github.com/fidit-space/fidit-forge.git
 cd fidit-forge
 
 # 2. Run the magic installer
@@ -71,7 +71,7 @@ sequenceDiagram
 
 ## 📖 Zero to Hero Guide
 
-Check out our comprehensive [Zero to Hero Wiki](https://github.com/your-username/fidit-forge/wiki) to learn how to build your own homelab.
+Check out our comprehensive [Zero to Hero Wiki](https://github.com/fidit-space/fidit-forge/wiki) to learn how to build your own homelab.
 
 ---
 
