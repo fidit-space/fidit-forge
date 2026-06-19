@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>AGY Enterprise Monorepo</h1>
+  <h1>FIDIT Forge</h1>
   <p>Your entire engineering lifestyle in a single, perfectly structured repository.</p>
-  <img src="https://via.placeholder.com/800x400.png?text=AGY+Monorepo+Banner" alt="AGY Monorepo Banner">
+  <img src="https://via.placeholder.com/800x400.png?text=FIDIT+Forge+Banner" alt="FIDIT Forge Banner">
 </div>
 
 ---
@@ -12,8 +12,8 @@ Want a full enterprise-grade Docker environment up and running in 10 seconds?
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/your-username/agy-monorepo.git
-cd agy-monorepo
+git clone https://github.com/your-username/fidit-forge.git
+cd fidit-forge
 
 # 2. Run the magic installer
 ./install.sh my-first-project
@@ -33,7 +33,7 @@ We strictly separate the **Memory Vault** (Markdown notes, diagrams) from the **
 
 ```mermaid
 graph TD
-    A[Root: AGY Monorepo] --> B[📁 Memory / Obsidian Vault]
+    A[Root: FIDIT Forge] --> B[📁 Memory / Obsidian Vault]
     A --> C[📁 Codebase / Projects]
     
     B --> B1[10_Projects]
@@ -71,7 +71,7 @@ sequenceDiagram
 
 ## 📖 Zero to Hero Guide
 
-Check out our comprehensive [Zero to Hero Wiki](https://github.com/your-username/agy-monorepo/wiki) to learn how to build your own homelab.
+Check out our comprehensive [Zero to Hero Wiki](https://github.com/your-username/fidit-forge/wiki) to learn how to build your own homelab.
 
 ---
 

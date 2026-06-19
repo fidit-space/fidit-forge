@@ -18,7 +18,7 @@ cat << "EOF"
  / ___ / /_/ //   |  
 /_/  |_\____//_/|_|  
 =========================
-Enterprise Monorepo Lab
+       FIDIT Forge       
 =========================
 EOF
 echo -e "${NC}"
@@ -37,7 +37,7 @@ if [ -d "$PROJECT_NAME" ]; then
   exit 1
 fi
 
-echo -e "${BLUE}🚀 Bootstrapping Enterprise WordPress Lab for: ${GREEN}$PROJECT_NAME${NC}..."
+echo -e "${BLUE}🚀 Bootstrapping FIDIT Forge for: ${GREEN}$PROJECT_NAME${NC}..."
 
 # 1. Ensure we are on master to branch off cleanly
 git checkout master

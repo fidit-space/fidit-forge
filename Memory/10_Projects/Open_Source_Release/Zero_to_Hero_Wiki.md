@@ -15,8 +15,8 @@ Docker is the engine that runs all our projects in isolated containers, meaning 
 This single command downloads our entire architectural blueprint.
 
 ```bash
-git clone https://github.com/your-username/agy-monorepo.git
-cd agy-monorepo
+git clone https://github.com/your-username/fidit-forge.git
+cd fidit-forge
 ```
 
 ## Step 3: Run the Script (The Magic)
@@ -29,6 +29,6 @@ Whenever you start a new project, simply run our magic installer script. It will
 *Boom.* You now have a live site running at `https://my-first-project.ddev.site`.
 
 ## Step 4: Hook up your Second Brain (The Memory)
-Open **Obsidian** and open the folder `agy-monorepo/Memory`. 
+Open **Obsidian** and open the folder `fidit-forge/Memory`. 
 
 You can now start taking notes, planning architectures, and logging daily progress. Because the code is in the root and notes are in `Memory/`, your Obsidian stays incredibly fast!
