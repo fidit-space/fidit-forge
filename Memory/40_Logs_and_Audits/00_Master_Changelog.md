@@ -26,3 +26,8 @@
 - **CICD:** Implemented PHP Deployer (`deploy.php`) and `.github/workflows/wp-deploy.yml` for zero-downtime atomic staging deployments.
 - **AUTOMATION:** Cloned the finalized Bedrock template into `Memory/30_Engineering/WP_Boilerplate` to serve as our Gold Standard.
 - **AUTOMATION:** Created `spin-up-wp.sh` at the vault root. We can now instantly scaffold new isolated client environments, injecting secure salts and configurations with a single command.
+
+### [2026-06-19]
+- **OPERATIONS:** Authored `Memory/20_Operations/WP_Scaffolding_Workflow.md` to document the precise lifecycle, bridging, and folder structures of the local environment.
+- **STRATEGY:** Formalized the "Multi-Stack Expansion Strategy" for non-WordPress frameworks (React, Node, Python), ensuring all new tech adheres to the strict Hub-and-Spoke and Docker containerization rules.
+- **AI-HANDOFF:** Drafted standard operating procedures (SOP) and exact CLI prompts for integrating external AI agents (like Claude Code) seamlessly into the existing Git and Obsidian workflows.
