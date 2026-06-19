@@ -1,0 +1,24 @@
+name: Boilerplate Request
+description: Suggest a new boilerplate stack (e.g. React, Python) to be added to the lab.
+title: "[BOILERPLATE]: "
+labels: ["enhancement", "boilerplate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to suggest a new boilerplate!
+  - type: input
+    id: stack
+    attributes:
+      label: What tech stack are you proposing?
+      description: e.g., Next.js + Tailwind, FastAPI + PostgreSQL
+      placeholder: Next.js + Tailwind
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Why do we need this?
+      description: Explain the use case for this boilerplate.
+    validations:
+      required: true
